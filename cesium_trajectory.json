@@ -1,0 +1,2072 @@
+[
+    {
+        "step": 0,
+        "position": [
+            116.395855,
+            39.904492,
+            100.0
+        ],
+        "speed": 0.0,
+        "reward": 0.0,
+        "energy": 0.0,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.444,
+        "sinr": 2.96
+    },
+    {
+        "step": 1,
+        "position": [
+            116.395872,
+            39.904505,
+            100.0
+        ],
+        "speed": 4.2,
+        "reward": -5.53,
+        "energy": 74.71,
+        "failures": 1,
+        "radar_front": 0.0,
+        "interference": 0.444,
+        "sinr": 2.81
+    },
+    {
+        "step": 2,
+        "position": [
+            116.3959,
+            39.904531,
+            100.0
+        ],
+        "speed": 7.47,
+        "reward": -3.44,
+        "energy": 65.99,
+        "failures": 2,
+        "radar_front": 0.0,
+        "interference": 0.435,
+        "sinr": 3.16
+    },
+    {
+        "step": 3,
+        "position": [
+            116.395937,
+            39.904567,
+            100.0
+        ],
+        "speed": 10.27,
+        "reward": -2.13,
+        "energy": 64.67,
+        "failures": 3,
+        "radar_front": 0.0,
+        "interference": 0.432,
+        "sinr": 2.98
+    },
+    {
+        "step": 4,
+        "position": [
+            116.395983,
+            39.904612,
+            100.0
+        ],
+        "speed": 12.83,
+        "reward": -6.28,
+        "energy": 68.15,
+        "failures": 4,
+        "radar_front": 0.0,
+        "interference": 0.428,
+        "sinr": 3.23
+    },
+    {
+        "step": 5,
+        "position": [
+            116.396041,
+            39.904661,
+            100.0
+        ],
+        "speed": 14.62,
+        "reward": -0.8,
+        "energy": 73.13,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.438,
+        "sinr": 3.86
+    },
+    {
+        "step": 6,
+        "position": [
+            116.396106,
+            39.904716,
+            100.0
+        ],
+        "speed": 16.58,
+        "reward": -0.56,
+        "energy": 81.07,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.451,
+        "sinr": 5.45
+    },
+    {
+        "step": 7,
+        "position": [
+            116.39618,
+            39.904778,
+            100.0
+        ],
+        "speed": 18.69,
+        "reward": -0.69,
+        "energy": 92.6,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.455,
+        "sinr": 7.88
+    },
+    {
+        "step": 8,
+        "position": [
+            116.396261,
+            39.904839,
+            100.0
+        ],
+        "speed": 19.43,
+        "reward": -0.41,
+        "energy": 97.42,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.464,
+        "sinr": 10.57
+    },
+    {
+        "step": 9,
+        "position": [
+            116.396346,
+            39.904905,
+            100.0
+        ],
+        "speed": 20.65,
+        "reward": -0.57,
+        "energy": 106.34,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.476,
+        "sinr": 13.0
+    },
+    {
+        "step": 10,
+        "position": [
+            116.396433,
+            39.904973,
+            100.0
+        ],
+        "speed": 21.08,
+        "reward": -0.49,
+        "energy": 109.79,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.487,
+        "sinr": 14.65
+    },
+    {
+        "step": 11,
+        "position": [
+            116.39652,
+            39.905041,
+            100.0
+        ],
+        "speed": 21.27,
+        "reward": -0.5,
+        "energy": 111.4,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.497,
+        "sinr": 15.92
+    },
+    {
+        "step": 12,
+        "position": [
+            116.396606,
+            39.905111,
+            100.0
+        ],
+        "speed": 21.42,
+        "reward": -0.54,
+        "energy": 112.6,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.514,
+        "sinr": 16.21
+    },
+    {
+        "step": 13,
+        "position": [
+            116.396692,
+            39.905182,
+            100.0
+        ],
+        "speed": 21.59,
+        "reward": -0.59,
+        "energy": 114.05,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.528,
+        "sinr": 16.5
+    },
+    {
+        "step": 14,
+        "position": [
+            116.396778,
+            39.905254,
+            100.0
+        ],
+        "speed": 21.78,
+        "reward": -0.72,
+        "energy": 115.73,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.573,
+        "sinr": 23.17
+    },
+    {
+        "step": 15,
+        "position": [
+            116.396864,
+            39.905327,
+            100.0
+        ],
+        "speed": 21.99,
+        "reward": -0.76,
+        "energy": 117.55,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.581,
+        "sinr": 22.68
+    },
+    {
+        "step": 16,
+        "position": [
+            116.396951,
+            39.905402,
+            100.0
+        ],
+        "speed": 22.21,
+        "reward": -0.82,
+        "energy": 119.61,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.581,
+        "sinr": 21.94
+    },
+    {
+        "step": 17,
+        "position": [
+            116.397038,
+            39.905477,
+            100.0
+        ],
+        "speed": 22.46,
+        "reward": -1.34,
+        "energy": 121.89,
+        "failures": 0,
+        "radar_front": 0.18,
+        "interference": 0.584,
+        "sinr": 20.61
+    },
+    {
+        "step": 18,
+        "position": [
+            116.397122,
+            39.90555,
+            100.0
+        ],
+        "speed": 21.74,
+        "reward": -0.83,
+        "energy": 115.36,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.589,
+        "sinr": 18.79
+    },
+    {
+        "step": 19,
+        "position": [
+            116.397207,
+            39.905625,
+            100.0
+        ],
+        "speed": 21.91,
+        "reward": -0.77,
+        "energy": 116.89,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.595,
+        "sinr": 16.14
+    },
+    {
+        "step": 20,
+        "position": [
+            116.397291,
+            39.9057,
+            100.0
+        ],
+        "speed": 22.09,
+        "reward": -1.28,
+        "energy": 118.44,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.597,
+        "sinr": 12.52
+    },
+    {
+        "step": 21,
+        "position": [
+            116.397379,
+            39.905773,
+            100.0
+        ],
+        "speed": 22.13,
+        "reward": -0.99,
+        "energy": 118.87,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.614,
+        "sinr": 5.85
+    },
+    {
+        "step": 22,
+        "position": [
+            116.397467,
+            39.905847,
+            100.0
+        ],
+        "speed": 22.34,
+        "reward": -0.48,
+        "energy": 120.74,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.388,
+        "sinr": 9.52
+    },
+    {
+        "step": 23,
+        "position": [
+            116.397555,
+            39.905923,
+            100.0
+        ],
+        "speed": 22.51,
+        "reward": -1.05,
+        "energy": 122.36,
+        "failures": 1,
+        "radar_front": 0.0,
+        "interference": 0.632,
+        "sinr": 2.62
+    },
+    {
+        "step": 24,
+        "position": [
+            116.397649,
+            39.905999,
+            100.0
+        ],
+        "speed": 23.45,
+        "reward": -1.83,
+        "energy": 131.59,
+        "failures": 0,
+        "radar_front": 0.16,
+        "interference": 0.646,
+        "sinr": 8.13
+    },
+    {
+        "step": 25,
+        "position": [
+            116.397734,
+            39.906072,
+            100.0
+        ],
+        "speed": 21.81,
+        "reward": -1.61,
+        "energy": 115.99,
+        "failures": 0,
+        "radar_front": 0.17,
+        "interference": 0.655,
+        "sinr": 10.47
+    },
+    {
+        "step": 26,
+        "position": [
+            116.397817,
+            39.906142,
+            100.0
+        ],
+        "speed": 20.97,
+        "reward": -1.89,
+        "energy": 108.9,
+        "failures": 0,
+        "radar_front": 0.2,
+        "interference": 0.662,
+        "sinr": 11.96
+    },
+    {
+        "step": 27,
+        "position": [
+            116.397917,
+            39.906212,
+            100.0
+        ],
+        "speed": 23.19,
+        "reward": -2.29,
+        "energy": 128.98,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.674,
+        "sinr": 12.76
+    },
+    {
+        "step": 28,
+        "position": [
+            116.398016,
+            39.906284,
+            100.0
+        ],
+        "speed": 23.25,
+        "reward": -1.91,
+        "energy": 129.54,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.688,
+        "sinr": 13.06
+    },
+    {
+        "step": 29,
+        "position": [
+            116.398121,
+            39.906361,
+            100.0
+        ],
+        "speed": 24.78,
+        "reward": -2.74,
+        "energy": 145.94,
+        "failures": 1,
+        "radar_front": 0.0,
+        "interference": 0.693,
+        "sinr": 1.58
+    },
+    {
+        "step": 30,
+        "position": [
+            116.398227,
+            39.906438,
+            100.0
+        ],
+        "speed": 25.0,
+        "reward": -3.01,
+        "energy": 148.55,
+        "failures": 2,
+        "radar_front": 0.0,
+        "interference": 0.706,
+        "sinr": 1.7
+    },
+    {
+        "step": 31,
+        "position": [
+            116.398337,
+            39.906512,
+            100.0
+        ],
+        "speed": 25.0,
+        "reward": -2.88,
+        "energy": 148.55,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.715,
+        "sinr": 1.33
+    },
+    {
+        "step": 32,
+        "position": [
+            116.398446,
+            39.906587,
+            100.0
+        ],
+        "speed": 25.0,
+        "reward": -2.29,
+        "energy": 148.55,
+        "failures": 1,
+        "radar_front": 0.0,
+        "interference": 0.7,
+        "sinr": 5.71
+    },
+    {
+        "step": 33,
+        "position": [
+            116.398554,
+            39.906662,
+            100.0
+        ],
+        "speed": 25.0,
+        "reward": -1.95,
+        "energy": 148.55,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.69,
+        "sinr": 6.47
+    },
+    {
+        "step": 34,
+        "position": [
+            116.398655,
+            39.906737,
+            100.0
+        ],
+        "speed": 23.95,
+        "reward": -1.78,
+        "energy": 136.8,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.689,
+        "sinr": 6.52
+    },
+    {
+        "step": 35,
+        "position": [
+            116.39875,
+            39.90681,
+            100.0
+        ],
+        "speed": 22.94,
+        "reward": -1.41,
+        "energy": 126.46,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.682,
+        "sinr": 6.95
+    },
+    {
+        "step": 36,
+        "position": [
+            116.39884,
+            39.906881,
+            100.0
+        ],
+        "speed": 22.06,
+        "reward": -1.15,
+        "energy": 118.19,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.683,
+        "sinr": 7.08
+    },
+    {
+        "step": 37,
+        "position": [
+            116.398926,
+            39.90695,
+            100.0
+        ],
+        "speed": 21.19,
+        "reward": -0.98,
+        "energy": 110.69,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.676,
+        "sinr": 7.17
+    },
+    {
+        "step": 38,
+        "position": [
+            116.399006,
+            39.907017,
+            100.0
+        ],
+        "speed": 20.3,
+        "reward": -0.84,
+        "energy": 103.71,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.669,
+        "sinr": 7.52
+    },
+    {
+        "step": 39,
+        "position": [
+            116.399081,
+            39.907083,
+            100.0
+        ],
+        "speed": 19.44,
+        "reward": -0.74,
+        "energy": 97.53,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.657,
+        "sinr": 7.96
+    },
+    {
+        "step": 40,
+        "position": [
+            116.399152,
+            39.907147,
+            100.0
+        ],
+        "speed": 18.7,
+        "reward": -1.24,
+        "energy": 92.69,
+        "failures": 0,
+        "radar_front": 0.19,
+        "interference": 0.655,
+        "sinr": 8.12
+    },
+    {
+        "step": 41,
+        "position": [
+            116.399239,
+            39.907211,
+            100.0
+        ],
+        "speed": 20.51,
+        "reward": -1.23,
+        "energy": 105.29,
+        "failures": 0,
+        "radar_front": 0.01,
+        "interference": 0.644,
+        "sinr": 7.9
+    },
+    {
+        "step": 42,
+        "position": [
+            116.399319,
+            39.907276,
+            100.0
+        ],
+        "speed": 19.99,
+        "reward": -0.81,
+        "energy": 101.4,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.64,
+        "sinr": 7.55
+    },
+    {
+        "step": 43,
+        "position": [
+            116.399393,
+            39.907339,
+            100.0
+        ],
+        "speed": 18.84,
+        "reward": -1.55,
+        "energy": 93.58,
+        "failures": 0,
+        "radar_front": 0.23,
+        "interference": 0.636,
+        "sinr": 7.06
+    },
+    {
+        "step": 44,
+        "position": [
+            116.399484,
+            39.907407,
+            100.0
+        ],
+        "speed": 21.64,
+        "reward": -2.32,
+        "energy": 114.53,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.624,
+        "sinr": 6.13
+    },
+    {
+        "step": 45,
+        "position": [
+            116.399582,
+            39.907476,
+            100.0
+        ],
+        "speed": 22.78,
+        "reward": -2.69,
+        "energy": 124.88,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.61,
+        "sinr": 4.59
+    },
+    {
+        "step": 46,
+        "position": [
+            116.399677,
+            39.907551,
+            100.0
+        ],
+        "speed": 23.31,
+        "reward": -1.56,
+        "energy": 130.14,
+        "failures": 1,
+        "radar_front": 0.0,
+        "interference": 0.586,
+        "sinr": 0.87
+    },
+    {
+        "step": 47,
+        "position": [
+            116.399771,
+            39.907629,
+            100.0
+        ],
+        "speed": 23.71,
+        "reward": -1.79,
+        "energy": 134.29,
+        "failures": 2,
+        "radar_front": 0.0,
+        "interference": 0.476,
+        "sinr": 4.04
+    },
+    {
+        "step": 48,
+        "position": [
+            116.39987,
+            39.907712,
+            100.0
+        ],
+        "speed": 25.0,
+        "reward": -3.06,
+        "energy": 148.55,
+        "failures": 3,
+        "radar_front": 0.0,
+        "interference": 0.469,
+        "sinr": 3.41
+    },
+    {
+        "step": 49,
+        "position": [
+            116.399969,
+            39.907795,
+            100.0
+        ],
+        "speed": 25.0,
+        "reward": -1.76,
+        "energy": 148.55,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.583,
+        "sinr": 4.02
+    },
+    {
+        "step": 50,
+        "position": [
+            116.400062,
+            39.907866,
+            100.0
+        ],
+        "speed": 22.46,
+        "reward": -1.42,
+        "energy": 121.92,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.569,
+        "sinr": 9.13
+    },
+    {
+        "step": 51,
+        "position": [
+            116.400147,
+            39.907927,
+            100.0
+        ],
+        "speed": 19.91,
+        "reward": -1.03,
+        "energy": 100.78,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.562,
+        "sinr": 12.22
+    },
+    {
+        "step": 52,
+        "position": [
+            116.400223,
+            39.907982,
+            100.0
+        ],
+        "speed": 17.84,
+        "reward": -3.76,
+        "energy": 87.57,
+        "failures": 0,
+        "radar_front": 0.44,
+        "interference": 0.566,
+        "sinr": 13.62
+    },
+    {
+        "step": 53,
+        "position": [
+            116.400316,
+            39.908046,
+            100.0
+        ],
+        "speed": 21.29,
+        "reward": -1.42,
+        "energy": 111.57,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.557,
+        "sinr": 15.12
+    },
+    {
+        "step": 54,
+        "position": [
+            116.400399,
+            39.908102,
+            100.0
+        ],
+        "speed": 18.91,
+        "reward": -0.96,
+        "energy": 93.99,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.551,
+        "sinr": 16.01
+    },
+    {
+        "step": 55,
+        "position": [
+            116.400473,
+            39.908155,
+            100.0
+        ],
+        "speed": 17.23,
+        "reward": -0.79,
+        "energy": 84.24,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.549,
+        "sinr": 15.87
+    },
+    {
+        "step": 56,
+        "position": [
+            116.400539,
+            39.908206,
+            100.0
+        ],
+        "speed": 16.03,
+        "reward": -0.8,
+        "energy": 78.56,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.544,
+        "sinr": 15.41
+    },
+    {
+        "step": 57,
+        "position": [
+            116.400607,
+            39.908261,
+            100.0
+        ],
+        "speed": 16.85,
+        "reward": -1.77,
+        "energy": 82.33,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.535,
+        "sinr": 13.69
+    },
+    {
+        "step": 58,
+        "position": [
+            116.400669,
+            39.90832,
+            100.0
+        ],
+        "speed": 16.88,
+        "reward": -2.85,
+        "energy": 82.5,
+        "failures": 0,
+        "radar_front": 0.3,
+        "interference": 0.528,
+        "sinr": 9.36
+    },
+    {
+        "step": 59,
+        "position": [
+            116.400745,
+            39.908388,
+            100.0
+        ],
+        "speed": 19.92,
+        "reward": -0.79,
+        "energy": 100.92,
+        "failures": 1,
+        "radar_front": 0.0,
+        "interference": 0.437,
+        "sinr": -0.53
+    },
+    {
+        "step": 60,
+        "position": [
+            116.400822,
+            39.908453,
+            100.0
+        ],
+        "speed": 19.72,
+        "reward": -0.44,
+        "energy": 99.48,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.516,
+        "sinr": 11.11
+    },
+    {
+        "step": 61,
+        "position": [
+            116.400892,
+            39.908509,
+            100.0
+        ],
+        "speed": 17.17,
+        "reward": -0.86,
+        "energy": 83.94,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.526,
+        "sinr": 15.56
+    },
+    {
+        "step": 62,
+        "position": [
+            116.400953,
+            39.908559,
+            100.0
+        ],
+        "speed": 15.25,
+        "reward": -1.33,
+        "energy": 75.42,
+        "failures": 0,
+        "radar_front": 0.16,
+        "interference": 0.531,
+        "sinr": 16.84
+    },
+    {
+        "step": 63,
+        "position": [
+            116.401003,
+            39.908613,
+            100.0
+        ],
+        "speed": 14.66,
+        "reward": -1.45,
+        "energy": 73.28,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.531,
+        "sinr": 16.76
+    },
+    {
+        "step": 64,
+        "position": [
+            116.401054,
+            39.908673,
+            100.0
+        ],
+        "speed": 16.02,
+        "reward": -0.7,
+        "energy": 78.52,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.522,
+        "sinr": 14.69
+    },
+    {
+        "step": 65,
+        "position": [
+            116.401104,
+            39.908732,
+            100.0
+        ],
+        "speed": 15.77,
+        "reward": -1.93,
+        "energy": 77.44,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.502,
+        "sinr": 9.49
+    },
+    {
+        "step": 66,
+        "position": [
+            116.401156,
+            39.908795,
+            100.0
+        ],
+        "speed": 16.48,
+        "reward": -1.06,
+        "energy": 80.6,
+        "failures": 1,
+        "radar_front": 0.0,
+        "interference": 0.453,
+        "sinr": 0.16
+    },
+    {
+        "step": 67,
+        "position": [
+            116.401223,
+            39.908867,
+            100.0
+        ],
+        "speed": 19.64,
+        "reward": -2.97,
+        "energy": 98.88,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.51,
+        "sinr": 5.74
+    },
+    {
+        "step": 68,
+        "position": [
+            116.401292,
+            39.908935,
+            100.0
+        ],
+        "speed": 19.22,
+        "reward": -0.76,
+        "energy": 96.02,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.686,
+        "sinr": 6.84
+    },
+    {
+        "step": 69,
+        "position": [
+            116.401355,
+            39.908993,
+            100.0
+        ],
+        "speed": 16.98,
+        "reward": -2.28,
+        "energy": 83.02,
+        "failures": 1,
+        "radar_front": 0.26,
+        "interference": 0.746,
+        "sinr": 1.66
+    },
+    {
+        "step": 70,
+        "position": [
+            116.401422,
+            39.909056,
+            100.0
+        ],
+        "speed": 17.98,
+        "reward": -0.78,
+        "energy": 88.37,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.686,
+        "sinr": 8.91
+    },
+    {
+        "step": 71,
+        "position": [
+            116.401483,
+            39.909112,
+            100.0
+        ],
+        "speed": 16.18,
+        "reward": -1.08,
+        "energy": 79.2,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.688,
+        "sinr": 11.82
+    },
+    {
+        "step": 72,
+        "position": [
+            116.401541,
+            39.909164,
+            100.0
+        ],
+        "speed": 15.25,
+        "reward": -0.77,
+        "energy": 75.39,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.564,
+        "sinr": 12.49
+    },
+    {
+        "step": 73,
+        "position": [
+            116.401598,
+            39.909214,
+            100.0
+        ],
+        "speed": 14.96,
+        "reward": -1.35,
+        "energy": 74.32,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.657,
+        "sinr": 15.38
+    },
+    {
+        "step": 74,
+        "position": [
+            116.40165,
+            39.909276,
+            100.0
+        ],
+        "speed": 16.25,
+        "reward": -1.1,
+        "energy": 79.53,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.637,
+        "sinr": 15.48
+    },
+    {
+        "step": 75,
+        "position": [
+            116.401704,
+            39.909335,
+            100.0
+        ],
+        "speed": 16.08,
+        "reward": -1.78,
+        "energy": 78.78,
+        "failures": 0,
+        "radar_front": 0.2,
+        "interference": 0.594,
+        "sinr": 14.58
+    },
+    {
+        "step": 76,
+        "position": [
+            116.401765,
+            39.909398,
+            100.0
+        ],
+        "speed": 17.51,
+        "reward": -1.26,
+        "energy": 85.76,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.521,
+        "sinr": 9.33
+    },
+    {
+        "step": 77,
+        "position": [
+            116.401826,
+            39.909469,
+            100.0
+        ],
+        "speed": 19.04,
+        "reward": -0.71,
+        "energy": 94.85,
+        "failures": 0,
+        "radar_front": 0.06,
+        "interference": 0.525,
+        "sinr": 8.02
+    },
+    {
+        "step": 78,
+        "position": [
+            116.401885,
+            39.90954,
+            100.0
+        ],
+        "speed": 18.61,
+        "reward": -0.57,
+        "energy": 92.08,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.635,
+        "sinr": 14.53
+    },
+    {
+        "step": 79,
+        "position": [
+            116.401945,
+            39.909605,
+            100.0
+        ],
+        "speed": 17.75,
+        "reward": -0.81,
+        "energy": 87.08,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.693,
+        "sinr": 15.43
+    },
+    {
+        "step": 80,
+        "position": [
+            116.402007,
+            39.909669,
+            100.0
+        ],
+        "speed": 17.72,
+        "reward": -0.72,
+        "energy": 86.88,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.599,
+        "sinr": 10.78
+    },
+    {
+        "step": 81,
+        "position": [
+            116.402072,
+            39.909738,
+            100.0
+        ],
+        "speed": 18.94,
+        "reward": -1.05,
+        "energy": 94.2,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.584,
+        "sinr": 8.39
+    },
+    {
+        "step": 82,
+        "position": [
+            116.40214,
+            39.909817,
+            100.0
+        ],
+        "speed": 21.07,
+        "reward": -1.23,
+        "energy": 109.69,
+        "failures": 1,
+        "radar_front": 0.0,
+        "interference": 0.532,
+        "sinr": 1.2
+    },
+    {
+        "step": 83,
+        "position": [
+            116.402209,
+            39.909901,
+            100.0
+        ],
+        "speed": 22.07,
+        "reward": -1.2,
+        "energy": 118.3,
+        "failures": 2,
+        "radar_front": 0.12,
+        "interference": 0.471,
+        "sinr": 3.28
+    },
+    {
+        "step": 84,
+        "position": [
+            116.402268,
+            39.909991,
+            100.0
+        ],
+        "speed": 22.41,
+        "reward": -1.34,
+        "energy": 121.41,
+        "failures": 0,
+        "radar_front": 0.01,
+        "interference": 0.588,
+        "sinr": 4.78
+    },
+    {
+        "step": 85,
+        "position": [
+            116.402328,
+            39.910074,
+            100.0
+        ],
+        "speed": 21.27,
+        "reward": -1.0,
+        "energy": 111.39,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.616,
+        "sinr": 6.79
+    },
+    {
+        "step": 86,
+        "position": [
+            116.402391,
+            39.910155,
+            100.0
+        ],
+        "speed": 20.99,
+        "reward": -0.81,
+        "energy": 109.05,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.629,
+        "sinr": 7.14
+    },
+    {
+        "step": 87,
+        "position": [
+            116.402455,
+            39.910236,
+            100.0
+        ],
+        "speed": 21.08,
+        "reward": -0.99,
+        "energy": 109.84,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.637,
+        "sinr": 6.16
+    },
+    {
+        "step": 88,
+        "position": [
+            116.402505,
+            39.910325,
+            100.0
+        ],
+        "speed": 21.65,
+        "reward": -1.76,
+        "energy": 114.6,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.632,
+        "sinr": 5.03
+    },
+    {
+        "step": 89,
+        "position": [
+            116.402553,
+            39.910414,
+            100.0
+        ],
+        "speed": 21.45,
+        "reward": -1.15,
+        "energy": 112.89,
+        "failures": 1,
+        "radar_front": 0.0,
+        "interference": 0.624,
+        "sinr": 3.06
+    },
+    {
+        "step": 90,
+        "position": [
+            116.40261,
+            39.910495,
+            100.0
+        ],
+        "speed": 20.34,
+        "reward": -1.05,
+        "energy": 103.96,
+        "failures": 2,
+        "radar_front": 0.0,
+        "interference": 0.586,
+        "sinr": 3.75
+    },
+    {
+        "step": 91,
+        "position": [
+            116.402664,
+            39.910568,
+            100.0
+        ],
+        "speed": 18.69,
+        "reward": -0.65,
+        "energy": 92.59,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.529,
+        "sinr": 5.68
+    },
+    {
+        "step": 92,
+        "position": [
+            116.402721,
+            39.910647,
+            100.0
+        ],
+        "speed": 20.05,
+        "reward": -0.52,
+        "energy": 101.87,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.453,
+        "sinr": 7.93
+    },
+    {
+        "step": 93,
+        "position": [
+            116.402781,
+            39.910731,
+            100.0
+        ],
+        "speed": 21.39,
+        "reward": -0.52,
+        "energy": 112.42,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.353,
+        "sinr": 9.19
+    },
+    {
+        "step": 94,
+        "position": [
+            116.402843,
+            39.91082,
+            100.0
+        ],
+        "speed": 22.55,
+        "reward": -0.84,
+        "energy": 122.76,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.408,
+        "sinr": 9.11
+    },
+    {
+        "step": 95,
+        "position": [
+            116.402907,
+            39.910913,
+            100.0
+        ],
+        "speed": 23.48,
+        "reward": -1.18,
+        "energy": 131.84,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.475,
+        "sinr": 8.83
+    },
+    {
+        "step": 96,
+        "position": [
+            116.402974,
+            39.91101,
+            100.0
+        ],
+        "speed": 24.36,
+        "reward": -1.53,
+        "energy": 141.27,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.518,
+        "sinr": 7.98
+    },
+    {
+        "step": 97,
+        "position": [
+            116.403045,
+            39.911108,
+            100.0
+        ],
+        "speed": 25.0,
+        "reward": -1.83,
+        "energy": 148.55,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.554,
+        "sinr": 7.51
+    },
+    {
+        "step": 98,
+        "position": [
+            116.403118,
+            39.911206,
+            100.0
+        ],
+        "speed": 25.0,
+        "reward": -1.89,
+        "energy": 148.55,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.571,
+        "sinr": 7.57
+    },
+    {
+        "step": 99,
+        "position": [
+            116.403196,
+            39.911301,
+            100.0
+        ],
+        "speed": 25.0,
+        "reward": -1.94,
+        "energy": 148.55,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.581,
+        "sinr": 7.54
+    },
+    {
+        "step": 100,
+        "position": [
+            116.403279,
+            39.911393,
+            100.0
+        ],
+        "speed": 25.0,
+        "reward": -1.97,
+        "energy": 148.55,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.588,
+        "sinr": 7.21
+    },
+    {
+        "step": 101,
+        "position": [
+            116.403368,
+            39.911483,
+            100.0
+        ],
+        "speed": 25.0,
+        "reward": -1.97,
+        "energy": 148.55,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.589,
+        "sinr": 8.1
+    },
+    {
+        "step": 102,
+        "position": [
+            116.403457,
+            39.911572,
+            100.0
+        ],
+        "speed": 25.0,
+        "reward": -1.75,
+        "energy": 148.55,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.587,
+        "sinr": 8.68
+    },
+    {
+        "step": 103,
+        "position": [
+            116.403541,
+            39.911662,
+            100.0
+        ],
+        "speed": 24.82,
+        "reward": -1.72,
+        "energy": 146.41,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.59,
+        "sinr": 8.43
+    },
+    {
+        "step": 104,
+        "position": [
+            116.403625,
+            39.911754,
+            100.0
+        ],
+        "speed": 25.0,
+        "reward": -1.67,
+        "energy": 148.55,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.585,
+        "sinr": 8.81
+    },
+    {
+        "step": 105,
+        "position": [
+            116.403704,
+            39.911847,
+            100.0
+        ],
+        "speed": 24.73,
+        "reward": -1.67,
+        "energy": 145.4,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.579,
+        "sinr": 9.39
+    },
+    {
+        "step": 106,
+        "position": [
+            116.403787,
+            39.91194,
+            100.0
+        ],
+        "speed": 25.0,
+        "reward": -1.74,
+        "energy": 148.55,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.578,
+        "sinr": 9.24
+    },
+    {
+        "step": 107,
+        "position": [
+            116.403862,
+            39.91203,
+            100.0
+        ],
+        "speed": 23.9,
+        "reward": -1.54,
+        "energy": 136.28,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.572,
+        "sinr": 9.56
+    },
+    {
+        "step": 108,
+        "position": [
+            116.403946,
+            39.91212,
+            100.0
+        ],
+        "speed": 24.48,
+        "reward": -1.66,
+        "energy": 142.54,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.563,
+        "sinr": 9.79
+    },
+    {
+        "step": 109,
+        "position": [
+            116.404018,
+            39.912205,
+            100.0
+        ],
+        "speed": 22.72,
+        "reward": -2.32,
+        "energy": 124.34,
+        "failures": 0,
+        "radar_front": 0.26,
+        "interference": 0.563,
+        "sinr": 9.34
+    },
+    {
+        "step": 110,
+        "position": [
+            116.404086,
+            39.912293,
+            100.0
+        ],
+        "speed": 22.77,
+        "reward": -1.21,
+        "energy": 124.81,
+        "failures": 0,
+        "radar_front": 0.08,
+        "interference": 0.556,
+        "sinr": 9.17
+    },
+    {
+        "step": 111,
+        "position": [
+            116.404148,
+            39.912382,
+            100.0
+        ],
+        "speed": 22.46,
+        "reward": -2.07,
+        "energy": 121.85,
+        "failures": 0,
+        "radar_front": 0.17,
+        "interference": 0.544,
+        "sinr": 9.72
+    },
+    {
+        "step": 112,
+        "position": [
+            116.404206,
+            39.912469,
+            100.0
+        ],
+        "speed": 21.71,
+        "reward": -1.9,
+        "energy": 115.13,
+        "failures": 0,
+        "radar_front": 0.07,
+        "interference": 0.589,
+        "sinr": 17.76
+    },
+    {
+        "step": 113,
+        "position": [
+            116.40427,
+            39.912555,
+            100.0
+        ],
+        "speed": 22.12,
+        "reward": -1.74,
+        "energy": 118.77,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.582,
+        "sinr": 16.93
+    },
+    {
+        "step": 114,
+        "position": [
+            116.404331,
+            39.912644,
+            100.0
+        ],
+        "speed": 22.29,
+        "reward": -2.18,
+        "energy": 120.29,
+        "failures": 0,
+        "radar_front": 0.09,
+        "interference": 0.641,
+        "sinr": 11.17
+    },
+    {
+        "step": 115,
+        "position": [
+            116.404394,
+            39.912743,
+            100.0
+        ],
+        "speed": 24.52,
+        "reward": -3.1,
+        "energy": 143.09,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.63,
+        "sinr": 9.57
+    },
+    {
+        "step": 116,
+        "position": [
+            116.404455,
+            39.912838,
+            100.0
+        ],
+        "speed": 23.65,
+        "reward": -2.14,
+        "energy": 133.64,
+        "failures": 1,
+        "radar_front": 0.0,
+        "interference": 0.59,
+        "sinr": 3.83
+    },
+    {
+        "step": 117,
+        "position": [
+            116.404509,
+            39.912939,
+            100.0
+        ],
+        "speed": 24.19,
+        "reward": -4.0,
+        "energy": 139.35,
+        "failures": 2,
+        "radar_front": 0.0,
+        "interference": 0.497,
+        "sinr": 0.31
+    },
+    {
+        "step": 118,
+        "position": [
+            116.404553,
+            39.913039,
+            100.0
+        ],
+        "speed": 23.49,
+        "reward": -2.96,
+        "energy": 132.0,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.437,
+        "sinr": 4.62
+    },
+    {
+        "step": 119,
+        "position": [
+            116.404612,
+            39.91313,
+            100.0
+        ],
+        "speed": 22.64,
+        "reward": -2.17,
+        "energy": 123.55,
+        "failures": 1,
+        "radar_front": 0.0,
+        "interference": 0.449,
+        "sinr": 3.49
+    },
+    {
+        "step": 120,
+        "position": [
+            116.404669,
+            39.913216,
+            100.0
+        ],
+        "speed": 21.56,
+        "reward": -1.69,
+        "energy": 113.85,
+        "failures": 2,
+        "radar_front": 0.0,
+        "interference": 0.477,
+        "sinr": 1.94
+    },
+    {
+        "step": 121,
+        "position": [
+            116.40473,
+            39.913306,
+            100.0
+        ],
+        "speed": 22.6,
+        "reward": -1.67,
+        "energy": 123.21,
+        "failures": 0,
+        "radar_front": 0.09,
+        "interference": 0.479,
+        "sinr": 5.63
+    },
+    {
+        "step": 122,
+        "position": [
+            116.404801,
+            39.913386,
+            100.0
+        ],
+        "speed": 21.56,
+        "reward": -1.34,
+        "energy": 113.79,
+        "failures": 0,
+        "radar_front": 0.02,
+        "interference": 0.488,
+        "sinr": 7.12
+    },
+    {
+        "step": 123,
+        "position": [
+            116.404877,
+            39.913454,
+            100.0
+        ],
+        "speed": 19.85,
+        "reward": -1.03,
+        "energy": 100.38,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.509,
+        "sinr": 6.82
+    },
+    {
+        "step": 124,
+        "position": [
+            116.404956,
+            39.913525,
+            100.0
+        ],
+        "speed": 20.85,
+        "reward": -0.99,
+        "energy": 107.94,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.534,
+        "sinr": 6.53
+    },
+    {
+        "step": 125,
+        "position": [
+            116.40504,
+            39.913604,
+            100.0
+        ],
+        "speed": 22.72,
+        "reward": -1.69,
+        "energy": 124.3,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.564,
+        "sinr": 5.2
+    },
+    {
+        "step": 126,
+        "position": [
+            116.405114,
+            39.913683,
+            100.0
+        ],
+        "speed": 21.65,
+        "reward": -1.91,
+        "energy": 114.63,
+        "failures": 1,
+        "radar_front": 0.0,
+        "interference": 0.599,
+        "sinr": 3.6
+    },
+    {
+        "step": 127,
+        "position": [
+            116.405193,
+            39.913768,
+            100.0
+        ],
+        "speed": 23.14,
+        "reward": -2.29,
+        "energy": 128.48,
+        "failures": 2,
+        "radar_front": 0.0,
+        "interference": 0.638,
+        "sinr": 1.56
+    },
+    {
+        "step": 128,
+        "position": [
+            116.405274,
+            39.913851,
+            100.0
+        ],
+        "speed": 23.19,
+        "reward": -1.79,
+        "energy": 128.89,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.626,
+        "sinr": 4.44
+    },
+    {
+        "step": 129,
+        "position": [
+            116.405357,
+            39.913921,
+            100.0
+        ],
+        "speed": 21.0,
+        "reward": -1.54,
+        "energy": 109.13,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.597,
+        "sinr": 6.74
+    },
+    {
+        "step": 130,
+        "position": [
+            116.405436,
+            39.913977,
+            100.0
+        ],
+        "speed": 18.44,
+        "reward": -1.16,
+        "energy": 91.04,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.575,
+        "sinr": 8.77
+    },
+    {
+        "step": 131,
+        "position": [
+            116.405515,
+            39.914022,
+            100.0
+        ],
+        "speed": 16.72,
+        "reward": -0.93,
+        "energy": 81.74,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.545,
+        "sinr": 10.57
+    },
+    {
+        "step": 132,
+        "position": [
+            116.405594,
+            39.914063,
+            100.0
+        ],
+        "speed": 16.36,
+        "reward": -0.58,
+        "energy": 80.02,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.524,
+        "sinr": 12.14
+    },
+    {
+        "step": 133,
+        "position": [
+            116.405675,
+            39.914103,
+            100.0
+        ],
+        "speed": 16.37,
+        "reward": -0.42,
+        "energy": 80.07,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.502,
+        "sinr": 13.06
+    },
+    {
+        "step": 134,
+        "position": [
+            116.405757,
+            39.914142,
+            100.0
+        ],
+        "speed": 16.52,
+        "reward": -0.32,
+        "energy": 80.75,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.484,
+        "sinr": 14.16
+    },
+    {
+        "step": 135,
+        "position": [
+            116.405839,
+            39.914183,
+            100.0
+        ],
+        "speed": 16.74,
+        "reward": -0.29,
+        "energy": 81.81,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.465,
+        "sinr": 14.77
+    },
+    {
+        "step": 136,
+        "position": [
+            116.405923,
+            39.914224,
+            100.0
+        ],
+        "speed": 16.96,
+        "reward": -0.26,
+        "energy": 82.9,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.44,
+        "sinr": 15.77
+    },
+    {
+        "step": 137,
+        "position": [
+            116.406008,
+            39.914266,
+            100.0
+        ],
+        "speed": 17.27,
+        "reward": 300.0,
+        "energy": 84.48,
+        "failures": 0,
+        "radar_front": 0.0,
+        "interference": 0.426,
+        "sinr": 15.83
+    }
+]
